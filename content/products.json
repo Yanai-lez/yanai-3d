@@ -1,16 +1,20 @@
 [
   {
-    "id": "p1791810937934",
-    "name": "קליקר חנוכיה 🕎",
+    "id": "p1798031243513",
+    "name": "קליקר נייק",
     "price": 5,
     "priceText": "",
-    "desc": "קליקר חנוכיה לחנוכה!🍩🕎",
-    "img": "p-1791811000409.jpg",
+    "desc": "",
+    "img": "p-1798031269638.jpg",
     "colors": 0,
     "colorLabels": [],
     "link": "",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p02",
@@ -20,10 +24,16 @@
     "desc": "קליקר ספיידרמן כיפי ויפה",
     "img": "02.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/3302947?appSharePlatform=copy",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p03",
@@ -33,10 +43,16 @@
     "desc": "מנעול לבקבוקים, מתאים לכל סוגי הבקבוקים! ( לא כולל יינות) \nאפשר לבחור את גודל החור לפי המנעול \n3.6/8 מ''מ קוטר פנימי של החור\n(המוצר לא כולל מנעול!)",
     "img": "03.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/2173666?appSharePlatform=copy",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p04",
@@ -100,10 +116,16 @@
     "desc": "מעמד חזק ועמיד לקורקינט",
     "img": "06.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/959315?appSharePlatform=whatsapp",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p07",
@@ -113,10 +135,16 @@
     "desc": "",
     "img": "07.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/1971172?appSharePlatform=whatsapp",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p08",
@@ -126,7 +154,9 @@
     "desc": "מגוון חלקי לגו בכל הגדלים ובכל הצבעים\nהמחיר משתנה בהתאם לחלק של הלגו",
     "img": "08.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/2207416?appSharePlatform=whatsapp",
     "specialOffer": null,
     "hidden": false,
@@ -148,10 +178,16 @@
     "desc": "דמויות לגו:\nדמות אחת ב-2 שקל\n50 דמויות ב 80 שקל",
     "img": "09.png",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/models/2725858?appSharePlatform=whatsapp",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p10",
@@ -161,10 +197,16 @@
     "desc": "",
     "img": "10.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1172656-print-in-place-gravity-knife-v1-no-supports",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p11",
@@ -174,10 +216,16 @@
     "desc": "",
     "img": "11.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2829855-pentaclick-v2-the-next-gen-rubber-band-clicker?from=search#profileId-3153025",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p12",
@@ -187,10 +235,16 @@
     "desc": "",
     "img": "12.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1444526-twisty-fidget-vase-jr#profileId-1849034",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p13",
@@ -200,10 +254,16 @@
     "desc": "",
     "img": "13.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2984861-ultimate-bubble-popper-fidget-toy-print-in-place#profileId-3349292",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p14",
@@ -213,10 +273,16 @@
     "desc": "",
     "img": "14.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2241650-infinite-pop-up-evo-fidget-toy#profileId-2440145",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p15",
@@ -226,10 +292,16 @@
     "desc": "",
     "img": "15.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2104673-finger-scooter-model-kit#profileId-2276291",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p16",
@@ -239,10 +311,16 @@
     "desc": "",
     "img": "16.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1245487-magnetic-toothbrush-travel-case#profileId-1266827",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p17",
@@ -252,10 +330,16 @@
     "desc": "",
     "img": "17.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1572338-infinity-cube-fidget-toy#profileId-1653876",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p18",
@@ -265,10 +349,16 @@
     "desc": "",
     "img": "18.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/654785-planetary-gears-finger-fidget-spinners#profileId-581749",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p19",
@@ -278,10 +368,16 @@
     "desc": "",
     "img": "19.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/461006-infinite-hexagon-v2-0-triangles#profileId-369659",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p20",
@@ -291,10 +387,16 @@
     "desc": "",
     "img": "20.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1125276-folding-triangle-fidget-chain-v2#profileId-1124505",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p21",
@@ -304,10 +406,16 @@
     "desc": "",
     "img": "21.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/521944-fidget-hexagon-twist#profileId-438584",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p22",
@@ -317,10 +425,16 @@
     "desc": "",
     "img": "22.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1492537-origami-transforming-cube#profileId-1563713",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p23",
@@ -330,10 +444,16 @@
     "desc": "",
     "img": "23.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2564032-cute-fried-egg-clicker#profileId-2825501",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p24",
@@ -343,10 +463,16 @@
     "desc": "",
     "img": "24.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/1441896-skull-brain-keyboard-clicker-keychain-no-suppo#profileId-1500899",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p25",
@@ -356,10 +482,16 @@
     "desc": "קליקר כף יד של כלב עם 6 לחצנים",
     "img": "25.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/586742-fidget-paw#profileId-508006",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p26",
@@ -369,10 +501,16 @@
     "desc": "קליקר piston ממינקראפט",
     "img": "26.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2005292-minecraft-piston-fidget-clicker#profileId-2159569",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p27",
@@ -382,10 +520,16 @@
     "desc": "קליקר דשא ממיינקראפט",
     "img": "27.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2711554-grass-block-clicker-minecraft-fidget-mx-switch#profileId-3002560",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p28",
@@ -395,10 +539,16 @@
     "desc": "קליקר פצצה ממיינקראפט",
     "img": "28.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2349082-minecraft-tnt-clicker#profileId-2568904",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p29",
@@ -408,10 +558,16 @@
     "desc": "קליקר פרינגלס מחזיק מפתחות",
     "img": "29.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2848309-cute-chips-clicker#profileId-3176782",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p30",
@@ -421,10 +577,16 @@
     "desc": "קליקר תמנון עם זרועות זזות",
     "img": "30.jpg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2193260-flexi-jellyfish-clicker-fidget-keychain#profileId-2381501",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p31",
@@ -434,10 +596,16 @@
     "desc": "",
     "img": "31.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/977080-glinda-crown-headband-wicked#profileId-950115",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p32",
@@ -447,10 +615,16 @@
     "desc": "קליקר שוקולד ב-4 גדלים",
     "img": "32.jpeg",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2685017-chocolate-bar-clicker#profileId-2974300",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   },
   {
     "id": "p33",
@@ -460,9 +634,15 @@
     "desc": "",
     "img": "33.png",
     "colors": 1,
-    "colorLabels": [],
+    "colorLabels": [
+      "צבע"
+    ],
     "link": "https://makerworld.com/en/models/2192995-low-poly-heart-keychain?from=search#profileId-2381196",
     "specialOffer": null,
-    "hidden": false
+    "hidden": false,
+    "textField": null,
+    "pricing": {
+      "type": "fixed"
+    }
   }
 ]
