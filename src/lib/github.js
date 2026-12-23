@@ -24,15 +24,25 @@ const headers = (token) => ({
 const enc = (s) => btoa(unescape(encodeURIComponent(s)));
 const dec = (b) => decodeURIComponent(escape(atob(b.replace(/\n/g, ""))));
 
-function authError(status) {
-  if (status === 401 || status === 403 || status === 404)
-    return new Error("אין הרשאת כתיבה ל-GitHub. בדוק שהטוקן עדיין בתוקף ושיש לו Contents: Read and write.");
-  return null;
+// הודעה מדויקת לפי קוד השגיאה, כדי לדעת מה באמת קרה לטוקן.
+async function githubError(res, action) {
+  let detail = "";
+  try {
+    detail = (await res.clone().json())?.message || "";
+  } catch {}
+  const suffix = detail ? ` (${res.status}: ${detail})` : ` (${res.status})`;
+  if (res.status === 401)
+    return new Error(`הטוקן של GitHub לא תקף או פג תוקפו. צריך ליצור טוקן חדש ולהחליף אותו במסך הכניסה.${suffix}`);
+  if (res.status === 403)
+    return new Error(`ל-GitHub אין הרשאה עם הטוקן הזה. בדוק שיש לו Contents: Read and write על הריפו yanai-3d.${suffix}`);
+  if (res.status === 404)
+    return new Error(`הריפו yanai-3d לא נגיש לטוקן הזה. בטוקן מסוג Fine-grained צריך לבחור את הריפו yanai-3d במפורש.${suffix}`);
+  return new Error(`${action} נכשלה${suffix}`);
 }
 
 export async function getJson(token, path) {
   const res = await fetch(`${base}/${path}?ref=${REPO.branch}`, { headers: headers(token), cache: "no-store" });
-  if (!res.ok) throw authError(res.status) || new Error(`הטעינה נכשלה (${res.status})`);
+  if (!res.ok) throw await githubError(res, "הטעינה");
   const json = await res.json();
   return { sha: json.sha, data: ensureIds(JSON.parse(dec(json.content))) };
 }
@@ -55,8 +65,28 @@ export async function saveJson(token, path, data, sha, message = "עדכון מ�
     err.code = "conflict";
     throw err;
   }
-  if (!res.ok) throw authError(res.status) || new Error(`השמירה נכשלה (${res.status})`);
+  if (!res.ok) throw await githubError(res, "השמירה");
   return (await res.json()).content.sha;
+}
+
+// החלפת טוקן: כותב את ה-blob המוצפן החדש ל-content/admin.json עם הטוקן החדש עצמו.
+// אם הכתיבה מצליחה, זו גם הוכחה שלטוקן החדש יש Contents: Read and write.
+export async function replaceAdminBlob(token, blob) {
+  const path = "content/admin.json";
+  const cur = await fetch(`${base}/${path}?ref=${REPO.branch}`, { headers: headers(token), cache: "no-store" });
+  if (!cur.ok) throw await githubError(cur, "בדיקת הטוקן החדש");
+  const { sha } = await cur.json();
+  const res = await fetch(`${base}/${path}`, {
+    method: "PUT",
+    headers: { ...headers(token), "Content-Type": "application/json" },
+    body: JSON.stringify({
+      message: "החלפת טוקן מנהל ממסך המנהל",
+      content: enc(JSON.stringify(blob, null, 2) + "\n"),
+      sha,
+      branch: REPO.branch,
+    }),
+  });
+  if (!res.ok) throw await githubError(res, "החלפת הטוקן");
 }
 
 // העלאת קובץ בינארי (תמונה) לנתיב חדש
@@ -66,5 +96,5 @@ export async function uploadBinary(token, path, base64, message = "העלאת ת
     headers: { ...headers(token), "Content-Type": "application/json" },
     body: JSON.stringify({ message, content: base64, branch: REPO.branch }),
   });
-  if (!res.ok) throw authError(res.status) || new Error(`העלאת התמונה נכשלה (${res.status})`);
+  if (!res.ok) throw await githubError(res, "העלאת התמונה");
 }
