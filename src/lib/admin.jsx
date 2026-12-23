@@ -1,5 +1,6 @@
 import { createContext, useContext, useState } from "react";
-import { decryptToken } from "./crypto.js";
+import { decryptToken, encryptToken } from "./crypto.js";
+import { replaceAdminBlob } from "./github.js";
 
 const AdminContext = createContext(null);
 const KEY = "yanai3d_admin_token";
@@ -33,6 +34,20 @@ export function AdminProvider({ children }) {
     }
   };
 
+  // החלפת טוקן שפג: מצפין את הטוקן החדש עם האימייל+סיסמה וכותב אותו ל-GitHub
+  // עם הטוקן החדש עצמו. מצליח רק אם לטוקן החדש יש הרשאת כתיבה. מחזיר "ok" או זורק שגיאה.
+  const rotateToken = async (email, password, newToken) => {
+    const t = newToken.trim();
+    if (password.length < 12) throw new Error("הסיסמה קצרה מדי (לפחות 12 תווים). הקובץ המוצפן גלוי באינטרנט.");
+    const blob = await encryptToken(t, email, password);
+    await replaceAdminBlob(t, blob);
+    try {
+      localStorage.setItem(KEY, t);
+    } catch {}
+    setToken(t);
+    return "ok";
+  };
+
   const logout = () => {
     try {
       localStorage.removeItem(KEY);
@@ -41,7 +56,7 @@ export function AdminProvider({ children }) {
   };
 
   return (
-    <AdminContext.Provider value={{ isAdmin: !!token, token, login, logout }}>
+    <AdminContext.Provider value={{ isAdmin: !!token, token, login, logout, rotateToken }}>
       {children}
     </AdminContext.Provider>
   );

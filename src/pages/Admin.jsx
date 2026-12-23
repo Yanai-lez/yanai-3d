@@ -10,9 +10,11 @@ import SettingsTab from "./admin/SettingsTab.jsx";
 import BackupTab from "./admin/BackupTab.jsx";
 
 function Login() {
-  const { login } = useAdmin();
+  const { login, rotateToken } = useAdmin();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [newToken, setNewToken] = useState("");
+  const [rotating, setRotating] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -20,6 +22,15 @@ function Login() {
     e.preventDefault();
     setBusy(true);
     setError("");
+    if (rotating) {
+      try {
+        await rotateToken(email, password, newToken);
+      } catch (err) {
+        setError(err.message || "החלפת הטוקן נכשלה");
+      }
+      setBusy(false);
+      return;
+    }
     const r = await login(email, password);
     setBusy(false);
     if (r === "wrong") setError("אימייל או סיסמה שגויים");
@@ -50,12 +61,50 @@ function Login() {
         autoComplete="current-password"
       />
 
+      {rotating && (
+        <>
+          <label className="block text-sm font-semibold mb-1">טוקן GitHub חדש</label>
+          <input
+            type="password"
+            dir="ltr"
+            value={newToken}
+            onChange={(e) => setNewToken(e.target.value)}
+            className="w-full border border-slate-200 rounded-lg px-3 py-2 mb-2 text-left"
+            autoComplete="off"
+            placeholder="github_pat_..."
+          />
+          <p className="text-xs text-slate-500 mb-3 leading-relaxed">
+            יוצרים טוקן חדש ב-
+            <a
+              href="https://github.com/settings/personal-access-tokens/new"
+              target="_blank"
+              rel="noreferrer"
+              className="underline font-semibold"
+            >
+              GitHub
+            </a>
+            : בוחרים Only select repositories ← yanai-3d, וב-Repository permissions נותנים
+            Contents: Read and write. הטוקן נשמר מוצפן עם האימייל והסיסמה שלמעלה.
+          </p>
+        </>
+      )}
+
       {error && <p className="text-sm text-red-600 mb-3">{error}</p>}
       <button
-        disabled={busy || !email.trim() || !password}
+        disabled={busy || !email.trim() || !password || (rotating && !newToken.trim())}
         className="w-full bg-slate-900 text-white rounded-xl py-3 font-bold disabled:opacity-40"
       >
-        {busy ? "בודק..." : "התחבר"}
+        {busy ? "בודק..." : rotating ? "החלף טוקן והתחבר" : "התחבר"}
+      </button>
+      <button
+        type="button"
+        onClick={() => {
+          setRotating(!rotating);
+          setError("");
+        }}
+        className="w-full text-center text-sm text-slate-500 underline mt-3"
+      >
+        {rotating ? "חזרה לכניסה רגילה" : "הטוקן פג או אין הרשאת כתיבה? החלפת טוקן"}
       </button>
     </form>
   );
